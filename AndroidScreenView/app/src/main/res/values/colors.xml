@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#000033</color>
+    <color name="colorPrimaryDark">#000033</color>
+    <color name="colorAccent">#006699</color>
+    <color name="colorActionBar">#003399</color>
+    <color name="colorLightGray">#EEEEEE</color>
+    <color name="colorEditTextBackgorund">#99CCFF</color>
+    <color name="colorbuttonBackgorund">#0066FF</color>
+    <color name="blackColor">#000000</color>
+</resources>
